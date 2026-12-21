@@ -70,7 +70,8 @@
 | --- | --- | --- |
 | [personal-profile-builder](https://github.com/schrolemons/personal-profile-builder) | 个人扩列条生成技能｜用自然语言生成可配置的HTML个人介绍页面 | — |
 | [hexo-md-builder](https://github.com/schrolemons/hexo-md-builder) | Hexo文章构建与排版技能｜Word转Markdown、旧文翻新与交互排版 | — |
-| [PPT-template](https://github.com/schrolemons/PPT-template) | 可复用的PPT模板技能｜包含版式、模块配置、素材与生成脚本 | — |
+| [logicalPPT](https://github.com/schrolemons/logicalPPT) | 论文组会大纲与讲解逻辑检查，核对证据、转场和覆盖范围 | — |
+| [ACAD_humanlikePPT](https://github.com/schrolemons/ACAD_humanlikePPT) | 可复用的PPT模板技能｜包含版式、模块配置、素材与生成脚本 | — |
 | [baoyan-info](https://github.com/schrolemons/baoyan-info) | 计算机、软件与AI保研信息查询技能｜基于CS-BAOYAN社区数据 | — |
 | [rawhtml](https://github.com/schrolemons/rawhtml) | Hexo原生HTML嵌入工具｜在Markdown文章中插入完整HTML页面 | — |
 | [skills](https://github.com/schrolemons/skills) | Anthropic Agent Skills技能集合 | [anthropics/skills](https://github.com/anthropics/skills) |
@@ -88,6 +89,7 @@
 | [anime](https://github.com/schrolemons/anime) | JavaScript动画引擎Anime.js | [juliangarnier/anime](https://github.com/juliangarnier/anime) |
 | [react-bits](https://github.com/schrolemons/react-bits) | 可定制的React动画与交互组件集合 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) |
 | [vocaloid-style-mv-pipeline](https://github.com/schrolemons/vocaloid-style-mv-pipeline) | Vocaloid风格手书与歌词MV制作流程及技能 | [EGSECDA/vocaloid-style-mv-pipeline](https://github.com/EGSECDA/vocaloid-style-mv-pipeline) |
+| [remotion](https://github.com/schrolemons/remotion) | 使用 React 以编程方式制作视频 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) |
 | [video-shotcraft](https://github.com/schrolemons/video-shotcraft) | 面向Claude Code与Codex的视频制作技能｜含Remotion镜头编排和剪映导出 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) |
 
 [按主题浏览这一类仓库](https://github.com/search?q=user%3Aschrolemons%20topic%3Acategory-creative%20fork%3Atrue&type=repositories)
@@ -99,6 +101,7 @@
 | 仓库 | 用途 | 来源 |
 | --- | --- | --- |
 | [cc-training](https://github.com/schrolemons/cc-training) | 基于sourdough的网络拥塞控制课程验证环境 | [litonglab/cc-training](https://github.com/litonglab/cc-training) |
+| [JEV-Notes](https://github.com/schrolemons/JEV-Notes) | Jev 生态调研笔记、OpenJev-4B 实跑记录及结果核对 | — |
 | [3D_FPS](https://github.com/schrolemons/3D_FPS) | Unity第一人称射击小游戏｜包含Windows可运行版本与游戏说明 | — |
 | [mahjong-bot](https://github.com/schrolemons/mahjong-bot) | C++17国标麻将课程项目｜目标牌型搜索、启发式估价与文本交互 | — |
 
